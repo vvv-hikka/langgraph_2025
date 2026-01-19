@@ -1,4 +1,4 @@
-# LangGraph projects
+# LangGraph
 
 This repository contains two LangGraph-based projects demonstrating different use cases of state graph workflows for data processing and question-answering systems.
 
@@ -12,7 +12,7 @@ A data validation pipeline that processes candidate information through multiple
 
 ### 2. Hotel QA Assistant
 
-**Main File:** `hotel_case/qa_assisitant.ipynb`
+**Main File:** `qa_assisitant.ipynb`
 
 An intelligent question-answering assistant for hotel guests that uses LangGraph to process questions and provides automated evaluation metrics.
 
@@ -22,5 +22,6 @@ An intelligent question-answering assistant for hotel guests that uses LangGraph
 - **GigaChat**: Russian LLM for natural language processing
 - **Sentence Transformers**: Embedding models for semantic similarity
 - **Jupyter Notebooks**: Interactive development and execution
+
 
 
