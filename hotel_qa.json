@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "question": "How many guests are allowed per room?",
+    "answer": "Our standard rooms accommodate up to 2 adults. Deluxe rooms can accommodate up to 4 guests. Children under 12 stay free when sharing existing bedding with parents. For larger groups, please contact us to discuss connecting rooms or suite options."
+  },
+  {
+    "id": 2,
+    "question": "Do you allow pets in the hotel?",
+    "answer": "Yes, we are a pet-friendly hotel! We welcome dogs and cats with a $25 per night pet fee. Pets must be leashed in common areas and cannot be left unattended in rooms. We provide pet beds and bowls upon request. Please inform us during booking if you're traveling with a pet."
+  },
+  {
+    "id": 3,
+    "question": "Is smoking allowed in the rooms?",
+    "answer": "All of our rooms are non-smoking. We have designated smoking areas located on the outdoor terrace on the 3rd floor and in the courtyard area. Smoking in rooms will result in a $250 cleaning fee. We appreciate your cooperation in maintaining a smoke-free environment for all guests."
+  },
+  {
+    "id": 4,
+    "question": "Is breakfast included in my stay?",
+    "answer": "Breakfast inclusion depends on your room rate. Our 'Breakfast Included' rates feature a complimentary continental breakfast served from 6:30 AM to 10:00 AM daily. If breakfast isn't included in your rate, you can purchase it for $15 per person. Check your booking confirmation or contact us to verify what's included."
+  },
+  {
+    "id": 5,
+    "question": "What is your cancellation policy?",
+    "answer": "Standard reservations can be cancelled up to 24 hours before your arrival date without penalty. Cancellations made within 24 hours of arrival are subject to a one-night charge. Special rates and group bookings may have different cancellation terms. Please review your booking confirmation for specific details."
+  },
+  {
+    "id": 6,
+    "question": "What are your check-in and check-out times?",
+    "answer": "Check-in begins at 3:00 PM and check-out is at 11:00 AM. Early check-in may be available starting at 1:00 PM for a $25 fee, subject to room availability. Late check-out until 1:00 PM can be arranged for $25, or until 3:00 PM for $50. Please contact the front desk to make arrangements."
+  },
+  {
+    "id": 7,
+    "question": "Do you have parking available?",
+    "answer": "Yes, we offer both self-parking and valet parking. Self-parking is $12 per night and valet parking is $20 per night. We also have electric vehicle charging stations available for $5 per night. Parking spaces are subject to availability, especially during peak seasons."
+  },
+  {
+    "id": 8,
+    "question": "Is WiFi available and is it free?",
+    "answer": "Yes, complimentary high-speed WiFi is available throughout the hotel, including all guest rooms and public areas. The network name is 'HotelGuest' and the password will be provided at check-in. For business travelers, we also offer premium WiFi with enhanced speed for $9.99 per day."
+  },
+  {
+    "id": 9,
+    "question": "What amenities are included in the rooms?",
+    "answer": "All rooms include air conditioning, flat-screen TV with cable channels, mini-refrigerator, coffee maker, iron and ironing board, hair dryer, and complimentary toiletries. Deluxe rooms also feature microwaves and sitting areas. Suites include separate living areas and kitchenettes."
+  },
+  {
+    "id": 10,
+    "question": "What are the pool and fitness center hours?",
+    "answer": "Our outdoor pool is open from 6:00 AM to 10:00 PM daily, weather permitting. The fitness center is available 24 hours a day for registered guests - you'll need your room key for access. Pool towels are available at the front desk. Please note children under 14 must be supervised by an adult in the pool area."
+  },
+  {
+    "id": 11,
+    "question": "Can I check in after midnight?",
+    "answer": "Yes, we offer 24-hour front desk service, so late check-in is available any time. However, if you expect to arrive after 11:00 PM, please call ahead to inform us, especially if you have a guaranteed late arrival rate. This helps ensure a smooth check-in process."
+  },
+  {
+    "id": 12,
+    "question": "Can I request an extra bed or crib for my room?",
+    "answer": "Yes, rollaway beds are available for $25 per night and must be requested in advance as quantities are limited. Cribs are complimentary and available upon request. Pack 'n plays can also be provided at no charge. Please call us at least 24 hours before arrival to guarantee availability."
+  },
+  {
+    "id": 13,
+    "question": "Are your rooms wheelchair accessible?",
+    "answer": "Yes, we have ADA-compliant accessible rooms available with features including wider doorways, roll-in showers, lowered closet rods, and accessible bathroom fixtures. Please specify your accessibility needs when booking to ensure we can accommodate you properly. Service animals are welcome at no additional charge."
+  },
+  {
+    "id": 14,
+    "question": "Do you offer laundry services?",
+    "answer": "We have both laundry services and self-service options. Professional laundry and dry cleaning services are available with next-day return (items received by 10 AM). We also have coin-operated washers and dryers on the 2nd floor available 24/7. Laundry detergent can be purchased at the front desk."
+  },
+  {
+    "id": 15,
+    "question": "What are your room service hours?",
+    "answer": "Room service is available from 6:30 AM to 11:00 PM daily. A limited late-night menu is available from 11:00 PM to 1:00 AM on weekends. A delivery fee of $3.50 applies to all room service orders. Menus are available in your room or by calling extension 7 from your room phone."
+  },
+  {
+    "id": 16,
+    "question": "Do you provide airport shuttle service?",
+    "answer": "Yes, we offer complimentary shuttle service to and from the airport from 5:00 AM to 11:00 PM. Shuttles run every 30 minutes during peak hours and every hour during off-peak times. Please call us upon arrival at the airport, and we'll dispatch the next available shuttle. Advanced reservations are recommended."
+  },
+  {
+    "id": 17,
+    "question": "What payment methods do you accept?",
+    "answer": "We accept all major credit cards (Visa, MasterCard, American Express, Discover), debit cards, and cash. A valid credit card is required at check-in for incidental charges, even if you're paying cash for the room. We do not accept personal checks or traveler's checks."
+  },
+  {
+    "id": 18,
+    "question": "What ID do I need to provide at check-in?",
+    "answer": "A valid government-issued photo ID (driver's license, passport, or state ID) is required at check-in. The name on the ID must match the name on the reservation. For international guests, a passport is required. If you're not the primary guest on the reservation, you'll need written authorization from the booking party."
+  },
+  {
+    "id": 19,
+    "question": "How do I report a noise complaint or disturbance?",
+    "answer": "Please contact the front desk immediately at extension 0 from your room phone or call our main number. Our staff will address the situation promptly and discreetly. We have quiet hours from 10:00 PM to 7:00 AM, and we take noise complaints seriously to ensure all guests have a peaceful stay."
+  },
+  {
+    "id": 20,
+    "question": "I left something in my room after checkout. Do you have lost and found?",
+    "answer": "Yes, we maintain a lost and found department. Please call us as soon as possible to report missing items and provide details about what you left and where. We hold items for 90 days before donation. If we locate your item, we can ship it to you at your expense, or you can arrange pickup. Items with no contact information are donated after 30 days."
+  }
+]
